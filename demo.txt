@@ -1,1 +1,3 @@
-this is feature 1 for this file.
+this is feature 1 for android.
+this is feature 1 for iphone.
+this is feature 1 for windows.
