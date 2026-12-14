@@ -1,4 +1,4 @@
-this is feature 1 for android.
+this is feature 1 for linux.
 this is feature 1 for iphone.
 this is feature 1 for windows.
 this is seconds last line for me?
